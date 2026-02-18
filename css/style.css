@@ -1,0 +1,106 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header {
+    width: 100vw;
+    height: auto;
+    font-size: 1.5em;
+    background-color: #1C1C1C;
+    color: #C0392B;
+}
+
+h1 {
+    font-size: 1.8em;
+    padding: .3em; 
+    font-family: "Righteous", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+.nav {
+    width: 100vw;   
+    height: 5vh;        
+    text-align: center;
+    background-color: #ECF0F1;
+    color: #1C1C1C;
+    font-size: 1.2em;
+}
+
+ul{
+    margin-left: 18vw;
+    padding-top: .4em;
+}
+
+ul li{
+    float: left;
+    list-style: none;
+    margin-left: 2em;
+}
+
+ul li a {
+    font-size: 1.8em;
+    text-decoration: none;
+    color: #1C1C1C;
+}
+
+a {
+    color: #1C1C1C;
+}
+
+ul li a:hover {
+    color: rgb(224, 216, 243);
+}
+
+.footer {
+    width: 100vw;
+    height: 7vh;
+    background-color: #ECF0F1;
+    color: #1C1C1C;
+    display: grid;
+    align-content: center;
+    align-items: center;
+    justify-items: center;
+}
+
+.content{
+    width: 100vw;
+    padding: 1em;
+    display: grid;
+    justify-items: center;
+    margin: 1em;
+    font-size: 1.2em;
+}
+
+.burgers{
+    padding: 5em;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.5em;
+    justify-items: center;
+    margin: 3em auto;
+    font-size: 1.2em;
+    text-align: center;
+    align-items: center;
+}
+
+form{
+
+    padding: 1em;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.5em;
+    justify-items: center;
+    margin: 3em auto;
+    font-size: 1.2em;
+    text-align: center;
+    align-items: end;
+
+}
+
+
+
